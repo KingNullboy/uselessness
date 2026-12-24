@@ -7,7 +7,7 @@ def tim():
 def bootstrap():
 	joe()
 
-def **main**():
+def main():
 	bootstrap()
 
 main()
